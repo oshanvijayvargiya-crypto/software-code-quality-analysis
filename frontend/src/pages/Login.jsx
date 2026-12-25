@@ -1,7 +1,7 @@
 import { useState, useContext } from 'react';
 import { AuthContext } from '../context/AuthContext';
 import { useNavigate, Link } from 'react-router-dom';
-import { Terminal } from 'lucide-react';
+import { Terminal, ArrowLeft } from 'lucide-react';
 
 export default function Login() {
   const { login } = useContext(AuthContext);
@@ -20,53 +20,67 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-deep-void px-4 py-8 sm:py-12">
-      <div className="w-full max-w-md bg-surface-subdued border border-surface-subdued/50 p-6 sm:p-8 shadow-2xl rounded-sm">
-        <div className="flex items-center gap-2 justify-center mb-6 sm:mb-8">
-          <Terminal className="text-scanner-green w-7 h-7 sm:w-8 sm:h-8" />
-          <h1 className="font-mono text-xl sm:text-2xl text-white">Auth::Login</h1>
+    <div className="min-h-screen flex items-center justify-center bg-[#000000] px-4 py-12">
+      <div className="w-full max-w-md surface-modal p-6 sm:p-8">
+        <div className="flex flex-col items-center text-center mb-6">
+          <div className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-[#404040] flex items-center justify-center mb-4">
+            <Terminal className="text-[#ffffff] w-5 h-5" />
+          </div>
+          <h1 className="text-[1.25rem] font-bold text-[#ffffff] mb-1">Sign in to CodeInsight</h1>
+          <p className="text-[0.875rem] text-[#a3a3a3]">Access your diagnostic history and reports.</p>
         </div>
 
         {error && (
-          <div className="mb-4 p-3 border border-critical-red/50 bg-critical-red/10 text-critical-red font-mono text-xs sm:text-sm rounded-sm">
-            &gt; ERROR: {error}
+          <div className="mb-5 p-3 border border-[#ef4444]/40 bg-[#ef4444]/10 text-[#ef4444] text-[0.875rem] rounded-lg">
+            {error}
           </div>
         )}
 
-        <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6">
+        <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-muted-steel font-mono text-xs sm:text-sm mb-2">EMAIL_ADDRESS</label>
+            <label className="block text-[#ffffff] text-[0.875rem] font-medium mb-1.5">
+              Email address <span className="text-[#22c55e]">*</span>
+            </label>
             <input
               type="email"
               required
-              className="w-full bg-deep-void border border-muted-steel/30 text-white p-2.5 sm:p-3 font-mono text-sm focus:border-scanner-green focus:outline-none focus:ring-1 focus:ring-scanner-green transition-colors rounded-sm"
+              placeholder="you@example.com"
+              className="input-field"
               value={formData.email}
               onChange={(e) => setFormData({ ...formData, email: e.target.value })}
             />
           </div>
           <div>
-            <label className="block text-muted-steel font-mono text-xs sm:text-sm mb-2">PASSWORD</label>
+            <label className="block text-[#ffffff] text-[0.875rem] font-medium mb-1.5">
+              Password <span className="text-[#22c55e]">*</span>
+            </label>
             <input
               type="password"
               required
-              className="w-full bg-deep-void border border-muted-steel/30 text-white p-2.5 sm:p-3 font-mono text-sm focus:border-scanner-green focus:outline-none focus:ring-1 focus:ring-scanner-green transition-colors rounded-sm"
+              placeholder="••••••••"
+              className="input-field"
               value={formData.password}
               onChange={(e) => setFormData({ ...formData, password: e.target.value })}
             />
           </div>
-          <button
-            type="submit"
-            className="w-full bg-scanner-green text-deep-void font-mono font-bold uppercase p-3 hover:bg-emerald-400 transition-colors text-sm rounded-sm shadow-[0_0_15px_rgba(0,255,157,0.2)]"
-          >
-            Execute Login
+          <button type="submit" className="btn-primary w-full py-2.5 mt-2">
+            Sign in
           </button>
         </form>
-        <div className="mt-6 text-center text-muted-steel font-mono text-xs sm:text-sm">
-          No account found? <Link to="/signup" className="text-scanner-green hover:underline">Run Signup</Link>
+
+        <div className="mt-6 pt-5 border-t border-[#262626] text-center text-[#a3a3a3] text-[0.875rem]">
+          Don't have an account?{' '}
+          <Link to="/signup" className="text-[#ffffff] font-medium hover:underline">
+            Create one
+          </Link>
         </div>
-        <div className="mt-4 text-center">
-          <Link to="/" className="text-muted-steel hover:text-white font-mono text-xs transition-colors">
-            ← Back to Homepage
+
+        <div className="mt-3 text-center">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-1.5 text-[#a3a3a3] hover:text-[#ffffff] text-[0.75rem] transition-colors"
+          >
+            <ArrowLeft className="w-3.5 h-3.5" /> Back to home
           </Link>
         </div>
       </div>
