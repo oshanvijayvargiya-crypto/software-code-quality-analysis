@@ -23,8 +23,8 @@ export default function Login() {
     <div className="min-h-screen flex items-center justify-center bg-[#000000] px-4 py-12">
       <div className="w-full max-w-md surface-modal p-6 sm:p-8">
         <div className="flex flex-col items-center text-center mb-6">
-          <div className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-[#404040] flex items-center justify-center mb-4">
-            <Terminal className="text-[#ffffff] w-5 h-5" />
+          <div className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-[#404040] flex items-center justify-center p-1.5 mb-4">
+            <img src="/logo.svg" alt="CodeInsight" className="w-full h-full object-contain" />
           </div>
           <h1 className="text-[1.25rem] font-bold text-[#ffffff] mb-1">Sign in to CodeInsight</h1>
           <p className="text-[0.875rem] text-[#a3a3a3]">Access your diagnostic history and reports.</p>

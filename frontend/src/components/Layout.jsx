@@ -29,8 +29,8 @@ export default function Layout({ children }) {
       {/* Mobile Top Header */}
       <header className="md:hidden flex items-center justify-between px-4 h-14 bg-[#000000]/95 backdrop-blur-md border-b border-[#262626] sticky top-0 z-30">
         <Link to="/dashboard" className="flex items-center gap-2.5">
-          <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center">
-            <Terminal className="text-[#ffffff] w-4 h-4" />
+          <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center p-1">
+            <img src="/logo.svg" alt="CodeInsight" className="w-full h-full object-contain" />
           </div>
           <span className="font-bold text-[15px] text-[#ffffff]">CodeInsight</span>
         </Link>
@@ -59,8 +59,8 @@ export default function Layout({ children }) {
       >
         <div className="px-4 h-14 border-b border-[#262626] flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center">
-              <Terminal className="text-[#ffffff] w-4 h-4" />
+            <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center p-1">
+              <img src="/logo.svg" alt="CodeInsight" className="w-full h-full object-contain" />
             </div>
             <span className="font-bold text-[15px] text-[#ffffff]">CodeInsight</span>
           </div>
@@ -111,8 +111,8 @@ export default function Layout({ children }) {
       <aside className="hidden md:flex w-60 border-r border-[#262626] bg-[#000000] flex-col shrink-0 min-h-screen sticky top-0 h-screen">
         <div className="px-5 h-16 border-b border-[#262626] flex items-center">
           <Link to="/" className="flex items-center gap-2.5">
-            <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center">
-              <Terminal className="text-[#ffffff] w-4 h-4" />
+            <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center p-1">
+              <img src="/logo.svg" alt="CodeInsight" className="w-full h-full object-contain" />
             </div>
             <span className="font-bold text-[15px] text-[#ffffff]">CodeInsight</span>
           </Link>

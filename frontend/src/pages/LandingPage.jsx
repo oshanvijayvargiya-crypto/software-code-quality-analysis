@@ -86,8 +86,8 @@ export default function LandingPage() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex justify-between items-center">
           <Link to="/" className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center">
-              <Terminal className="text-[#ffffff] w-4 h-4" />
+            <div className="w-8 h-8 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center p-1">
+              <img src="/logo.svg" alt="CodeInsight" className="w-full h-full object-contain" />
             </div>
             <span className="font-bold text-[1rem] tracking-[-0.01em] text-[#ffffff]">
               CodeInsight
@@ -460,8 +460,8 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="space-y-4">
             <div className="flex items-center gap-2.5">
-              <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center">
-                <Terminal className="text-[#ffffff] w-3.5 h-3.5" />
+              <div className="w-7 h-7 rounded-lg bg-[#1a1a1a] border border-[#262626] flex items-center justify-center p-1">
+                <img src="/logo.svg" alt="CodeInsight" className="w-full h-full object-contain" />
               </div>
               <span className="font-bold text-[#ffffff]">CodeInsight</span>
             </div>
